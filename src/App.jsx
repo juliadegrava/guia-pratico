@@ -3,7 +3,7 @@ import CardFuncionario from "./CardFuncionario";
 import styles from "./App.module.css";
 
 function App() {
-  // 1. Lista original (Base de dados)
+  // 1. Lista original 
   const listaFuncionarios = [
     { id: 1, nome: "Ana Silva", cargo: "Desenvolvedora Frontend", foto: "https://randomuser.me/api/portraits/women/44.jpg" },
     { id: 2, nome: "Carlos Eduardo", cargo: "Engenheiro de Software", foto: "https://randomuser.me/api/portraits/men/32.jpg" },
